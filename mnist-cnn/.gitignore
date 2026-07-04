@@ -1,0 +1,105 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+.venv/
+.env/
+
+# =========================
+# IDEs / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Datasets (VERY IMPORTANT)
+# =========================
+data/
+dataset/
+datasets/
+raw_data/
+processed_data/
+
+*.csv
+*.h5
+*.hdf5
+*.tfrecord
+*.npy
+*.npz
+
+# =========================
+# Model checkpoints / weights
+# =========================
+checkpoints/
+models/
+weights/
+saved_models/
+
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# =========================
+# Training logs / outputs
+# =========================
+logs/
+log/
+runs/
+tensorboard/
+wandb/
+mlruns/
+
+# =========================
+# Experiment outputs
+# =========================
+experiments/
+outputs/
+results/
+predictions/
+figures/
+
+# =========================
+# Large cache / frameworks
+# =========================
+.cache/
+torch/
+huggingface/
+keras/
+tensorflow/
+
+# =========================
+# Backup / temporary files
+# =========================
+*.bak
+*.tmp
+*.temp
+
+# =========================
+# Large model exports
+# =========================
+*.onnx
+*.pb
+*.tflite
